@@ -1,0 +1,50 @@
+/* Smooth scrolling for the entire app */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Ensure responsive images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Mobile-first responsive utilities */
+@media (max-width: 640px) {
+  /* Small mobile adjustments */
+  .navbar {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 768px) {
+  /* Tablet adjustments */
+  .navbar {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Ensure buttons are touch-friendly on mobile */
+button {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Smooth transitions for interactive elements */
+button, a {
+  transition: all 0.3s ease;
+}
+
+/* Prevent horizontal scroll */
+body {
+  overflow-x: hidden;
+}
+
+/* Make tables more responsive */
+@media (max-width: 640px) {
+  table {
+    font-size: 0.875rem;
+  }
+}
